@@ -1,0 +1,2 @@
+# -Business-Analysis-Project-Zomato-Restaurant-Data-Cleaning-and-Exploration-
+"Business Analysis Project: Zomato Restaurant Data Cleaning and Exploration. This repository contains Python-based data preprocessing and analysis notebooks for cleaning and exploring a Zomato restaurant dataset, handling missing values, feature engineering, and generating insights through visualizations on cuisines, ratings, pricing, and delivery 
